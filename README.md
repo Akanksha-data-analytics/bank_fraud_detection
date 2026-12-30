@@ -1,3 +1,5 @@
+![Banner](1798646767051.jpg)
+
 # 🛡️ AI Banking Fraud Prevention & Detection System
 
 ## 📌 Project Overview
